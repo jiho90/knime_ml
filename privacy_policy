@@ -1,0 +1,79 @@
+Privacy Policy
+
+Effective Date: [Insert Date]
+Last Updated: [Insert Date]
+
+1. Overview
+
+This Privacy Policy explains how the KNIME-to-Python Converter GPT (“the GPT”, “we”, or “our”) handles user data. The GPT is designed to transform KNIME workflows into equivalent Python code in a Google Colab–ready notebook format, and—if requested by the user—upload the generated notebook to a specified GitHub repository through an authenticated connection.
+
+2. Information We Collect
+
+We do not collect or store any personal data, credentials, or files outside the scope of the current GPT session.
+During use, the following data may be processed temporarily for the purpose of fulfilling the user’s request:
+
+The KNIME workflow content (provided by the user).
+
+The generated Python notebook code.
+
+Repository information provided by the user (owner, repo name, file path, and branch).
+
+Commit messages and metadata necessary to create or update files on GitHub.
+
+No information is persisted, logged, or shared beyond the immediate API calls necessary to complete the GitHub upload.
+
+3. Data Sharing and Transfers
+
+When a user instructs the GPT to push a notebook to GitHub, the following data are sent securely to GitHub’s REST API:
+
+The notebook file content (Base64-encoded).
+
+The specified commit message.
+
+The file path and repository details.
+
+This transfer occurs only under the authenticated GitHub account of the user. The GPT does not access, view, or store any other GitHub data.
+
+4. Authentication
+
+Authentication with GitHub uses OAuth 2.0, ensuring that:
+
+The user grants explicit permission to write to their repositories.
+
+Access tokens are handled directly by GitHub and OpenAI’s secure action framework.
+
+The GPT itself never stores or logs these tokens.
+
+5. Data Retention
+
+All data processed by the GPT exist only in-memory for the duration of the session.
+We do not retain, log, or archive any content, credentials, or metadata once the action completes.
+
+6. User Responsibility
+
+Users should:
+
+Avoid providing confidential or sensitive data in KNIME workflows.
+
+Review repository permissions before authorizing access.
+
+Revoke OAuth access from GitHub’s settings at any time.
+
+7. Security Measures
+
+All communication between the GPT, OpenAI’s platform, and GitHub uses encrypted HTTPS connections.
+
+No external servers or databases are used.
+
+No data are transmitted to any third party other than GitHub (when explicitly requested by the user).
+
+8. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Updates will be reflected by revising the “Effective Date” above.
+
+9. Contact
+
+For questions or concerns regarding this policy or data handling, please contact:
+Jiho Yang
+Email: jiho90@gmail.com
+GitHub: [https://github.com/jiho90]
